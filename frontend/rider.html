@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>行者终端 · 暖途</title>
+    <script>
+      (function(){
+        var s=document.createElement('script');
+        s.src='/config.local.js';
+        s.onerror=function(){var e=document.createElement('script');e.src='/config.example.js';document.head.appendChild(e);};
+        document.head.appendChild(s);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="rider-app"></div>
+    <script type="module" src="./src/rider-main.ts"></script>
+  </body>
+  </html>
